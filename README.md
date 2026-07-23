@@ -176,7 +176,3 @@ Cloud Database Integration
 
 Project Purpose
 This project was developed as a cybersecurity-focused academic project to demonstrate practical implementation of Identity and Access Management concepts commonly used in enterprise environments.
-
-Author: S.Rishithareddy
-Project: Smart Identity & Access Management (IAM) System
-Domain: Cybersecurity / Identity & Access Management (IAM)
